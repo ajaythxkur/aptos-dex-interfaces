@@ -1,0 +1,10 @@
+[package]
+name = "Liquidswapv05"
+version = "0.0.1"
+
+
+[dependencies]
+AptosFramework = {git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "72421d32d77f1877ded478e96f5b95914de1df91"}
+
+[addresses]
+liquidswap_v05 = "0x163df34fccbf003ce219d3f1d9e70d140b60622cb9dd47599c25fb2f797ba6e"

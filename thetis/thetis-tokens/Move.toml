@@ -1,0 +1,10 @@
+[package]
+name = "thetis-tokens"
+version = "0.0.1"
+
+
+[dependencies]
+AptosFramework = {git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "72421d32d77f1877ded478e96f5b95914de1df91"}
+
+[addresses]
+thetis_tokens = "0x5511f4a902b2b4fe2a42012bc651ecd029e73bcdc414ed166b77e45e97acab41"

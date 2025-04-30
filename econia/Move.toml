@@ -1,0 +1,10 @@
+[package]
+name = "Econia"
+version = "0.0.1"
+
+
+[dependencies]
+AptosFramework = {git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "72421d32d77f1877ded478e96f5b95914de1df91"}
+
+[addresses]
+econia = "0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c"

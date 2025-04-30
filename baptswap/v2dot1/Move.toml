@@ -1,0 +1,10 @@
+[package]
+name = "BaptswapV2.1"
+version = "0.0.1"
+
+
+[dependencies]
+AptosFramework = {git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "72421d32d77f1877ded478e96f5b95914de1df91"}
+
+[addresses]
+baptswap_v2dot1 = "0xe52923154e25c258d9befb0237a30b4001c63dc3bb73011c29cb3739befffcef"

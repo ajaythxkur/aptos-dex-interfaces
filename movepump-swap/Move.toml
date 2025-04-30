@@ -1,0 +1,10 @@
+[package]
+name = "movepump_swap"
+version = "0.0.1"
+
+
+[dependencies]
+AptosFramework = {git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "72421d32d77f1877ded478e96f5b95914de1df91"}
+
+[addresses]
+movepump_swap = "0x3c9907aac8b90f9e9803d9a3834fba07e2e53c12c3b2842b4378e02ee34ae29c"

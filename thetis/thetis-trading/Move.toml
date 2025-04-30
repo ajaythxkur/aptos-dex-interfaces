@@ -1,0 +1,10 @@
+[package]
+name = "thetis-trading"
+version = "0.0.1"
+
+
+[dependencies]
+AptosFramework = {git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "72421d32d77f1877ded478e96f5b95914de1df91"}
+
+[addresses]
+thetis_trading = "0xc727553dd5019c4887581f0a89dca9c8ea400116d70e9da7164897812c6646e"

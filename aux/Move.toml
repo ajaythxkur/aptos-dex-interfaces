@@ -1,0 +1,10 @@
+[package]
+name = "aux"
+version = "0.0.1"
+
+
+[dependencies]
+AptosFramework = {git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "72421d32d77f1877ded478e96f5b95914de1df91"}
+
+[addresses]
+aux = "0xbd35135844473187163ca197ca93b2ab014370587bb0ed3befff9e902d6bb541"
